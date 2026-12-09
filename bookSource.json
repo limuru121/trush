@@ -1,0 +1,15 @@
+[
+  {
+    "bookSourceGroup": "小说",
+    "bookSourceName": "吾爱文学网",
+    "bookSourceType": 0,
+    "bookSourceUrl": "http://m.x2552.com/",
+    "customOrder": 0,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "lastUpdateTime": 1781422741551,
+    "respondTime": 180000,
+    "weight": 0
+  }
+]
